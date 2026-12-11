@@ -156,7 +156,7 @@ For local manual checks, start the servers below and visit any public page. Dism
 
 ## Run locally
 
-Use Node.js 20.6 or newer. From the project root, start the API:
+Use Node.js 22.x (the backend package supports `>=22 <23`). From the project root, copy `backend/.env.example` to `backend/.env`, fill in the required local settings and secrets, and start the API:
 
 ```powershell
 node --env-file=backend/.env backend/server.js
